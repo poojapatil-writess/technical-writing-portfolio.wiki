@@ -1,4 +1,4 @@
-# User Journey: Booking a Hotel on Make 
+# User Journey: Booking a Hotel on MakeMyTrip
 
 ## Table of Contents
 1. Overview
@@ -58,8 +58,50 @@ Once the search results are displayed, the user can refine the results using fil
 ### 4.3	Selecting a Hotel
 The user browses the available hotel listings and compares room prices, ratings, amenities, guest reviews, and property policies. After selecting a suitable hotel, the user chooses a preferred room and clicks **Book This Now** to continue.
 
+<img width="700" height="300" alt="Picture9" src="https://github.com/user-attachments/assets/feb897fc-7ea5-4421-83db-7dd1c611ffd5" />
 
+### 4.4	Reviewing the Booking
+The user reviews the booking summary to verify the selected hotel, room type, stay dates, cancellation policy, and price breakdown. If available, the user may apply a promotional coupon before proceeding to the next step.
 
+<img width="700" height="300" alt="Picture10" src="https://github.com/user-attachments/assets/f31de00d-0d94-4080-830c-2558b7ee345f" />
 
+### 4.5	Entering Guest Details
+The user enters the required guest information, including the guest's full name, email address, and mobile number. If the reservation is being made on behalf of another person, the appropriate option can be selected before continuing.
 
+<img width="700" height="300" alt="Picture11" src="https://github.com/user-attachments/assets/7d1bcc2f-bac5-4a26-97e5-0d370208cac1" />
 
+### 4.6 Payment
+The user selects a preferred payment method from the available options, reviews the total payable amount, and proceeds toward completing the booking.
+Available payment methods include:
+-	UPI.
+-	Credit or Debit Card.
+-	Net Banking.
+-	EMI.
+-	Wallets.
+-	Scan to Pay (QR Code).
+
+ℹ **Note:** The payment process was intentionally not completed to avoid an actual transaction. Completing it would typically lead to a confirmation screen and email. A minor ₹1 difference (with a slightly different fee breakdown) was also observed between this total and the one shown at Review Booking.
+
+<img width="700" height="300" alt="Picture12" src="https://github.com/user-attachments/assets/791e8724-a363-4211-aca5-958931e31385" />
+
+## 5.	Alternate Paths
+The following alternate paths were identified but were not fully explored during this walkthrough.
+
+| Alternate Path | Description |
+| --- | --- |
+| Google Sign-In | The user may choose to sign in using a Google account. |
+| Email Sign-In | The user may choose to sign in using an email address. |
+| Coupon Application | Promotional coupons can be applied before payment. |
+| OTP Retry | If the OTP expires or is entered incorrectly, a new OTP can be requested. |
+| Search Modification | The user may return to modify the destination, dates, guest details, or filters before selecting a hotel. |
+
+## 6.	Points of Confusion
+
+| Observation | Impact |
+| --- | --- |
+| The homepage defaults to the **Flights** tab. | Users intending to book a hotel must first switch to the **Hotels** tab. |
+| Multiple travel services are displayed on the homepage. | The interface may appear busy to first-time users. |
+| Several promotional offers are displayed throughout the booking process. | Users may spend additional time comparing discounts before continuing. |
+
+## 7.	Summary
+The MakeMyTrip hotel booking journey is structured into clear stages that guide the user from searching for a hotel to reaching the payment page. The platform provides useful search filters, detailed hotel information, and a straightforward booking flow that supports informed decision-making. Although the homepage defaults to the Flights tab, requiring an additional step for hotel bookings, the overall experience remains intuitive and easy to navigate for first-time users.
